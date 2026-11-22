@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raccoon City | Contacto</title>
+</head>
+<body id ="arriba">
+    <header>
+        <a href="index.html"> Raccoon City</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ciudad.html">Ciudad</a></li>
+                <li><a href="lugares.html">Lugares</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <section class="info-contacto">
+            <h1>Contacto y Atención al Visitante</h1>
+            <p>Comunicate con la Oficina de Turismo de Raccoon City para planificar tu estadía o reportar incidentes en los senderos.</p>
+            <ul>
+                <li><strong>Correo electrónico:</strong> <a href="mailto:turismo@raccooncity.gov">turismo@raccooncity.gov</a></li>
+                <li><strong>Teléfono de emergencias y consultas:</strong> <a href="tel:+15550199">+1 (555) 0199</a></li>
+                <li><strong>Dirección:</strong> Avenida Ennerdale 402, Distrito Central, Raccoon City</li>
+            </ul>
+        </section>
+
+        <section class="formulario-contacto">
+            <h2>Envianos tu consulta</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej. Leon S. Kennedy">
+                </div>
+
+                <div>
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                </div>
+
+                <div>
+                    <label for="motivo">Motivo de consulta:</label>
+                    <select id="motivo" name="motivo">
+                        <option value="turismo">Información turística general</option>
+                        <option value="umbrella">Visitas a la Corporación Umbrella</option>
+                        <option value="arklay">Permisos de campamento en Montañas Arklay</option>
+                        <option value="salud">Reporte de síntomas de gripe estacional</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha estimada de visita:</label>
+                    <input type="date" id="fecha" name="fecha">
+                </div>
+
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribí tu consulta acá..."></textarea>
+                </div>
+
+                <button type="submit">Enviar consulta</button>
+            </form>
+        </section>
+    
+    </main>
+</body>
+</html>
