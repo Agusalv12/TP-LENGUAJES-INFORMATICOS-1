@@ -1,0 +1,337 @@
+/*
+    PALETA DE COLORES
+*/
+:root {
+    --color-primario:#1b222c; 
+    --color-secundario: #2a3441; 
+    --color-acento: #c8102e; 
+    --color-fondo:#11141a; 
+    --color-texto: #1a1a1a; 
+    --fuente-principal: 'Quantico', sans-serif;
+    --color-texto-claro: #e5e7eb;
+}
+
+/*
+    RESET BASICO
+*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/*
+    ESTILOS GENERALES
+*/
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    line-height: 1.6;
+    font-size: 16px;
+}
+main {
+    padding: 2rem  1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}   
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+/*
+    HEADER Y NAVEGACION
+*/
+
+header {
+    background-color: var(--color-primario);
+    padding: 1.25rem 2rem;
+    border-bottom: 2px solid var(--color-acento);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.25rem;
+    
+}
+
+
+header > a {
+  color: var(--color-texto-claro);
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+nav a {
+    color: var(--color-texto-claro);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav a:hover{
+    color: var(--color-acento);
+}
+
+/*
+    SECCIONES
+*/
+
+section,aside {
+    background-color: var(--color-primario);
+    border: 1px solid var(--color-secundario);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+section a{
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+.lugares article{
+    
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 0;
+}
+.lugares article img{
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 0px;    
+    margin: 0.75rem 0 1rem;
+}
+.lugares article a{
+    margin-top: auto;
+    font-weight: bold;
+}
+h1{
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: var(--color-acento);
+}
+h2{
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--color-acento);
+}
+h3{
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+p{
+    margin-bottom: 1rem;
+}
+
+/*
+    ARTICLES Y LISTA DE DATOS
+*/
+
+article {
+    background-color: var(--color-primario);
+    border: 1px solid var(--color-secundario);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--color-acento);
+}
+
+dl{
+    background-color: var(--color-primario);
+    border: 1px solid var(--color-secundario);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+dt{
+    font-weight: bold;
+    color: var(--color-acento);
+    margin-top: 0.8rem;
+}
+dd{
+    margin-bottom: 0.5rem;
+    margin-left: 1rem;
+}
+
+/*
+    BOTONES Y FORMULARIO
+*/
+.boton {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-texto-claro);
+    padding: 0.7rem 1.3rem;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.boton:hover {
+    background-color: var(--color-secundario);
+}
+
+form {
+    background-color: var(--color-primario);
+    border: 1px solid var(--color-secundario);
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid var(--color-secundario);
+    border-radius: 5px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    font-family: var(--fuente-principal);
+}
+
+input:focus,select:focus,textarea:focus {
+    outline: none;
+    border-color: var(--color-acento);
+}
+form button[type="submit"] {
+    background-color: var(--color-acento);
+    color: var(--color-texto-claro);
+    padding: 0.7rem 1.3rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+form button[type="submit"]:hover {
+    background-color: var(--color-secundario);
+}
+
+/*
+    FOOTER
+*/
+footer {
+    background-color: var(--color-primario);
+    text-align: center;
+    padding: 2rem;
+    border-top: 2px solid var(--color-secundario);
+    margin-top: 2rem;
+}
+footer p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+footer a{
+    color: var(--color-texto-claro);
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover{
+    color: var(--color-acento);
+}
+
+/*
+    BOOTSTRAP - PERSONALIZACIONES
+*/
+
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: var(--color-texto-claro);
+    font-family: var(--fuente-principal);
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: var(--color-acento);
+}
+
+.card {
+    background-color: var(--color-primario);
+    color: var(--color-texto-claro);
+    border: 1px solid var(--color-secundario);
+}
+
+.btn-acento {
+    background-color: var(--color-acento);
+    color: var(--color-texto-claro);
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-acento:hover,
+.btn-acento:focus {
+    background-color: var(--color-secundario);
+    color: var(--color-texto-claro);
+}
+
+.carousel-item img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.carousel-caption {
+    background-color: var(--color-primario);
+    border: 1px solid var(--color-secundario);
+    padding: 1rem;
+    border-radius: 6px;
+}
+.carousel-caption h5 {
+    color: var(--color-acento);
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+.carousel-caption p {
+    color: var(--color-texto-claro);
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/*
+    FLEXBOX 
+*/
+.grilla-flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.grilla-flex > *{
+    flex: 1 1 280px;
+}
+/*
+    POSICIONAMIENTO
+*/
+.navbar {
+    background-color: var(--color-primario);
+    border-bottom: 2px solid var(--color-acento);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    width: 100%;
+}

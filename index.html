@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raccoon City | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body id="arriba">
+    <header class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Raccoon City</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ciudad.html">Ciudad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lugares.html">Lugares</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="Bienvenida">
+           <h1>Bienvenido a Raccoon City</h1>
+           <p>Donde la tranquilidad de las Montañas Arklay se encuentra con el progreso tecnológico. Una comunidad pujante impulsada por la innovación de la <strong>Corporación Umbrella</strong>. </p>
+           <div id="carouselCiudad" class="carousel slide my-3" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselCiudad" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselCiudad" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselCiudad" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner rounded">
+            <div class="carousel-item active">
+                <img src="img/raccooncity.jpg" class="d-block w-100" alt="Entrada de Raccoon City">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Raccoon City</h5>
+                    <p>Bienvenido a nuestra hermosa ciudad.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/racoonCityLLuvia.jpg" class="d-block w-100" alt="Raccoon City bajo la lluvia">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Noches lluviosas en Raccoon City</h5>
+                    <p>Calles húmedas, neblina y la actividad urbana que nunca se detiene.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/racconCityCiudad.jpg" class="d-block w-100" alt="Escena nocturna en el centro de Raccoon City">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Orden y tranquilidad GARANTIZADOS</h5>
+                    <p>Operativos rutinarios en el centro de la ciudad.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselCiudad" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselCiudad" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+           <a href="ciudad.html" class="boton">Conoce más</a>
+        </section>
+        
+        <section class="Lugares container my-4">
+            <h2>Lugares de interés</h2>
+            <p>Explora los lugares más emblemáticos de Raccoon City</p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/umbrella.jpg" class="card-img-top" alt="Logo de la Corporación Umbrella">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-danger align-self-start mb-2">Destacado</span>
+                            <h3 class="card-title">Corporación Umbrella</h3>
+                            <p class="card-text">La Corporación Umbrella es una empresa multinacional que ha dejado su huella en Raccoon City. Conocida por sus avances en biotecnología y farmacéutica, ha sido un motor clave en el desarrollo económico de la ciudad.</p>
+                            <a href="lugares.html" class="btn btn-acento mt-auto">Descubrir más acerca de estos lugares</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/montanas.jpg" class="card-img-top" alt="Montañas Arklay">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-secondary align-self-start mb-2">Naturaleza</span>
+                            <h3 class="card-title">Montañas Arklay</h3>
+                            <p class="card-text">Las Montañas Arklay ofrecen un escape natural a los habitantes de Raccoon City. Con senderos para caminatas y vistas panorámicas, son un lugar perfecto para disfrutar de la naturaleza y la tranquilidad.</p>
+                            <a href="lugares.html" class="btn btn-acento mt-auto">Descubrir más acerca de estos lugares</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/comisaria.jpg" class="card-img-top" alt="Comisaria de Raccoon City">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-secondary align-self-start mb-2">Seguridad</span>
+                            <h3 class="card-title">Comisaria de Raccoon City</h3>
+                            <p class="card-text">La Comisaria de Raccoon City es el centro de operaciones de la fuerza policial local. Proporciona servicios de seguridad y protección a los ciudadanos, manteniendo el orden y la tranquilidad en la comunidad.</p>
+                            <a href="lugares.html" class="btn btn-acento mt-auto">Descubrir más acerca de estos lugares</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <aside id="novedades">
+            <h2>Novedades</h2>
+            <article>
+                <h3>Campaña de Prevención contra la Gripe Estacional.</h3>
+                <p> El aumento de vecinos con fiebre alta, pérdida del apetito y movilidad reducida, el Hospital General de Raccoon junto a Umbrella lanzaron una jornada de vacunación gratuita. Recordá: si un vecino te muerde en un ataque de delirio febril, desinfectá la herida de inmediato.</p>
+            </article>
+        </aside>
+        <section class="Contacto">
+            <h2>Contacto</h2>
+            <p>Para obtener más información sobre Raccoon City, no dudes en ponerte en contacto con nosotros. Estamos aquí para ayudarte y responder a todas tus preguntas.</p>
+            <a href="contacto.html" class="boton">Contáctanos</a>
+        </section>
+    </main>
+    <footer> 
+    <p><em>"Construyendo el mañana junto a la Corporación Umbrella."</em></p>
+        <ul>
+            <li><a href="#arriba">Volver arriba</a></li>
+            <li><a href="contacto.html">Centro de atención al visitante</a></li>
+            <li><a href="https://www.residentevil.com" target="_blank" rel="noopener noreferrer">Seguinos en nuestra otra pagina OFICIAL</a></li>
+        </ul>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
