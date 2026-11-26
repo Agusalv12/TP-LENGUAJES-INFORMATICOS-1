@@ -41,18 +41,14 @@
 
         <section class="formulario-contacto">
             <h2>Envianos tu consulta</h2>
-            <form action="#" method="post">
-                <div>
+            <form action="#" method="post" novalidate>
+                
                     <label for="nombre">Nombre completo:</label>
                     <input type="text" id="nombre" name="nombre" required placeholder="Ej. Leon S. Kennedy">
-                </div>
-
-                <div>
+        
                     <label for="email">Correo electrónico:</label>
                     <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
-                </div>
-
-                <div>
+    
                     <label for="motivo">Motivo de consulta:</label>
                     <select id="motivo" name="motivo">
                         <option value="turismo">Información turística general</option>
@@ -60,19 +56,19 @@
                         <option value="arklay">Permisos de campamento en Montañas Arklay</option>
                         <option value="salud">Reporte de síntomas de gripe estacional</option>
                     </select>
-                </div>
+               
 
-                <div>
+              
                     <label for="fecha">Fecha estimada de visita:</label>
                     <input type="date" id="fecha" name="fecha">
-                </div>
+                
 
-                <div>
+                
                     <label for="mensaje">Mensaje:</label>
                     <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribí tu consulta acá..."></textarea>
-                </div>
-
+                
                 <button type="submit">Enviar consulta</button>
+                <p id="mensajeFormulario" class="alert mt-3 d-none" role="alert"></p>
             </form>
         </section>
     
@@ -86,5 +82,6 @@
         </ul>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
 </body>
 </html>
